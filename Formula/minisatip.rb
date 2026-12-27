@@ -1,7 +1,7 @@
 class Minisatip < Formula
   desc "SAT>IP server with HDHomeRun emulation, userspace DVB drivers, and macOS support"
   homepage "https://github.com/rado0x54/minisatip"
-  version "0.2.3"
+  version "0.2.4"
   license "GPL-2.0-or-later"
 
   # The release binary is built with libdvbcsa, libsrt, libhdhomerun, and
@@ -12,18 +12,18 @@ class Minisatip < Formula
   on_macos do
     on_arm do
       url "https://github.com/rado0x54/minisatip/releases/download/v#{version}/minisatip-userspace-dvb-arm64-darwin.zip"
-      sha256 "232e11bbbc451243700ef2aa9df156f9d67e4955422d5c91edea540a1f43896b"
+      sha256 "8e6883a0c042585894e6a57c2cf02170196b64dff3ce4248d0d0499652376639"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/rado0x54/minisatip/releases/download/v#{version}/minisatip-userspace-dvb-aarch64-linux.zip"
-      sha256 "8cebfb3a46f2f97bd9c75b5e8062b5799bda84bcd47bc70106b73056dd504ba4"
+      sha256 "be1149d9595c8a16ca29ce0ceb8d930f3de86f84dd1d1f57be14e4ca7a4c7453"
     end
     on_intel do
       url "https://github.com/rado0x54/minisatip/releases/download/v#{version}/minisatip-userspace-dvb-x86_64-linux.zip"
-      sha256 "8b9a95a8ea0ad4de56f96cb7ea8d5a8a1b276b1f2ae1113f318d1dbb151302d0"
+      sha256 "80b9021767c60c6a22a563ac6b17abb7c0fe9393689afa55979ccbc2f6e204d8"
     end
   end
 
